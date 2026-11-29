@@ -36,6 +36,7 @@ window#waybar {
 #clock,
 #pulseaudio,
 #network,
+#custom-pia,
 #cpu,
 #memory,
 #disk,
@@ -50,8 +51,13 @@ window#waybar {
   background: #ae81ff;
 }
 
+#custom-pia.connected {
+  color: #66d9ef;
+}
+
 #pulseaudio.muted,
-#network.disconnected {
+#network.disconnected,
+#custom-pia.disconnected {
   color: #f92672;
 }
 

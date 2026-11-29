@@ -4,7 +4,7 @@
   "spacing": 10,
   "modules-left": ["sway/workspaces", "sway/mode"],
   "modules-center": ["clock"],
-  "modules-right": ["pulseaudio", "network", "cpu", "memory", "disk", "battery"],
+  "modules-right": ["pulseaudio", "network", "custom/pia", "cpu", "memory", "disk", "battery"],
   "sway/workspaces": {
     "disable-scroll": true,
     "format": "{name}"
@@ -28,6 +28,14 @@
     "tooltip-format-disconnected": "Disconnected",
     "on-click": "swaymsg exec \"\\$term -e nmtui\"",
     "markup": "pango"
+  },
+  "custom/pia": {
+    "exec": "~/.config/waybar/pia-status.sh",
+    "interval": 5,
+    "return-type": "json",
+    "format": "{}",
+    "tooltip": true,
+    "on-click": "pia-client"
   },
   "cpu": {
     "interval": 5,
